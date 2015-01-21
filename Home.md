@@ -1,7 +1,11 @@
-Global view 
+Jobcomp elasticsearch plugin
 
-![kibana global view](https://raw.githubusercontent.com/wiki/asanchez1987/jobcomp-elasticsearch/screenshots/kibana-global-view.png)
+See screenshots:
 
-Detailed view
+![Screenshots](https://github.com/asanchez1987/jobcomp-elasticsearch/wiki/Screenshots)
 
-![kibana job details](https://raw.githubusercontent.com/wiki/asanchez1987/jobcomp-elasticsearch/screenshots/kibana-jobcomp-details.png)
++ Introduciton
+
+lorem ipsum
+
++ Installation
