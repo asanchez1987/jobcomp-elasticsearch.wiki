@@ -1,11 +1,11 @@
-Jobcomp elasticsearch plugin
+# Jobcomp elasticsearch plugin
 
 See screenshots:
 
-![Screenshots](https://github.com/asanchez1987/jobcomp-elasticsearch/wiki/Screenshots)
+[Screenshots](https://github.com/asanchez1987/jobcomp-elasticsearch/wiki/Screenshots)
 
-+ Introduciton
+## Introduciton
 
 lorem ipsum
 
-+ Installation
+## Installation
