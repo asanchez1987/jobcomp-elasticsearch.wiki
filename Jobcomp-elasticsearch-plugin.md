@@ -39,4 +39,4 @@ Plugin can be enabled and configured through slurm.conf, here is an example:
 
 Make sure that the ElasticSearch server is reachable from the Slurm controller host.
 
-All the jobs will be stored in the **slurm** index with type **jobcomp**
+All the jobs will be stored in the **slurm** index with type **jobcomp**.
