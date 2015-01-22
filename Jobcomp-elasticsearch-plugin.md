@@ -7,7 +7,7 @@ to finished jobs (COMPLETED, CANCELLED, FAILED, TIMEOUT, NODE_FAIL) in a custom
 If data can't be indexed for whatever reason (server not reachable, index in readonly mode, etc.),
 the plugin saves the job information in a state file for future retries.
 
-It is a good idea to have a web layer over your ElasticSearch server, such as [Kibana](http://www.elasticsearch.org/overview/kibana/), to visualize the data.
+It is a good idea to have a web layer over your ElasticSearch server, such as [Kibana](http://www.elasticsearch.org/overview/kibana/), in order to visualize the data.
 
 Here you can find some [Screenshots](https://github.com/asanchez1987/jobcomp-elasticsearch/wiki/Screenshots).
 
