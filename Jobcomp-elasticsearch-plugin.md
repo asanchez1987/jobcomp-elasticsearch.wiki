@@ -4,7 +4,9 @@ See screenshots:
 
 ## Introduciton
 
-lorem ipsum
+**jobcomp/elasticsearch** is a job completion plugin that inserts the information related
+to finished jobs (COMPLETED, CANCELLED, FAILED, TIMEOUT, NODE_FAIL) in a custom
+[ElasticSearch](http://www.elasticsearch.org/) server. 
 
 ## Installation
 
